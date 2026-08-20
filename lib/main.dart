@@ -5,18 +5,6 @@ void main() {
     runApp(app);
 }
 
-class ContadorApp extends StatelessWidget{
+class ContadorApp {
 
-    @override
-    Widget build(BuildContext context){
-        return MaterialApp(
-            home: Material(
-                child: Text('Hello world' ,
-                    style: TextStyle(
-                        color: Color.fromRGBO(255,0,0,0.5)
-                    )
-                )
-            )
-        );
-    }
 }
