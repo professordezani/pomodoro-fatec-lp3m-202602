@@ -5,6 +5,6 @@ void main() {
     runApp(app);
 }
 
-class ContadorApp {
+class ContadorApp extends StatelessWidget{
 
 }
