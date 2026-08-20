@@ -11,9 +11,12 @@ class ContadorApp extends StatelessWidget{
     Widget build(BuildContext context){
         return MaterialApp(
             home: Material(
-                child: Text('Hello world')
+                child: Text('Hello world' ,
+                    style: TextStyle(
+                        color: Colors.blue
+                    )
+                )
             )
         );
     }
-
 }
