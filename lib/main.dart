@@ -13,7 +13,7 @@ class ContadorApp extends StatelessWidget{
             home: Material(
                 child: Text('Hello world' ,
                     style: TextStyle(
-                        color: Color(0xFFFF0000)
+                        color: Color.fromRGBO(0,255,0,1)
                     )
                 )
             )
